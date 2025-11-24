@@ -1,0 +1,7 @@
+Date,Producer,Product_Name,Category,Quantity_Available,Price_per_Unit,Manufacturing_Date,Expiry_Date,Storage_Type,Status
+2025-09-09,shiva retailers,bottleguard,Vegetables,493,10.0,2025-09-09,2025-09-14,Ambient,Available
+2025-09-09,shiva retailers,tomato,Vegetables,500,10.0,2025-09-10,2025-09-20,Ambient,Available
+2025-09-09,shiva retailers,milk,Dairy,40,32.0,2025-09-09,2025-09-11,Refrigerated,Available
+2025-09-24,star,tomato,Vegetables,100,5.0,2025-09-24,2025-10-05,Ambient,Available
+2025-09-24,Producer_1,Tomato,Vegetables,200,28.0,2025-09-24,2025-09-26,Ambient,Available
+2025-11-22,Local_Market_1,FISH,Meat,192,23.0,2025-11-21,2025-11-24,Frozen,Available
